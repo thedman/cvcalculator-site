@@ -1277,6 +1277,16 @@
 .cv2-hero .cv2-actions a.google-play-badge {padding:0;border:0;background:none}
 @media(max-width:570px){.cv2-hero{padding-top:1.3rem}.cv2-hero .container{padding-inline:16px}.cv2-hero h1{font-size:clamp(2rem,9vw,2.45rem);margin:.26em 0 .36em}.cv2-hero p{font-size:1rem;line-height:1.38;margin-top:.55rem}.cv2-hero .cv2-small{font-size:.89rem}.cv2-hero .cv2-actions{margin-top:.85rem}}
 </style>
+<style>
+.cv-education-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(1.4rem,5vw,4rem);align-items:center}
+.cv-education-paths{padding:clamp(1rem,2.7vw,2rem);border:1px solid #586b86;border-radius:.7rem;background:#192942;min-width:0}
+.cv-education-paths h2{color:#fbf5e9;font:700 clamp(1.3rem,2.2vw,1.7rem)/1.2 Georgia,serif;margin:0 0 .85rem}
+.cv-education-paths h3{color:#f3d590;font-size:1.03rem;margin:0}
+.cv-education-paths div+div{margin-top:1rem;padding-top:1rem;border-top:1px solid #586b86}
+.cv2-hero .cv-education-paths p{margin:.28rem 0 .38rem;font-size:.95rem;line-height:1.48}
+.cv-education-paths a{color:#f3d590;text-decoration:underline;text-underline-offset:.2em;display:inline-block;padding:.25rem 0}
+@media(max-width:820px){.cv-education-hero{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <a href="#main-content" class="cv-skip-link">Skip to content</a>
@@ -1288,39 +1298,32 @@
     </a>
 
 
-    <div class="cv-nav-links"><a href="/#resources">Learn</a><a href="/#plan-guides">Plan guides</a><a href="#download" class="nav-cta" data-ga-event="cta_clicked" data-ga-cta_id="nav_download" data-ga-page_type="homepage" data-ga-destination_type="internal" data-ga-entry_point="nav" data-ga-event_property_id="cvcalculator">Get the app</a></div>
+    <div class="cv-nav-links"><a href="/#resources">Learn</a><a href="/#plan-guides">Plan guides</a><a href="#download" data-ga-event="cta_clicked" data-ga-cta_id="nav_download" data-ga-page_type="homepage" data-ga-destination_type="internal" data-ga-entry_point="nav" data-ga-event_property_id="cvcalculator">Mobile app</a></div>
 </nav>
 <main id="main-content">
 
   <!-- HERO -->
   <section class="cv2-hero" aria-labelledby="cv2-hero-heading">
-    <div class="container cv2-hero-inner">
+    <div class="container cv-education-hero">
       <div>
-        <div class="cv2-kicker">Commuted value calculator · Canada</div>
+        <div class="cv2-kicker">Canadian defined-benefit pensions</div>
         <h1 id="cv2-hero-heading">Understand what your pension could be worth.</h1>
-        <p>Estimate the lump-sum value of your earned defined benefit pension from your annual statement or termination package. No administrator quote needed.</p>
-        <p><strong>Start with a free estimate.</strong> Get a sense of what your pension could be worth.</p>
-        <p class="cv2-small">Your administrator confirms the official value and options. No transfer recommendation.</p>
+        <p>A commuted value is the lump-sum value today of future pension payments. Start by understanding the pension you’ve earned, what your statement tells you, and which choices may apply.</p>
         <div class="cv2-actions">
-            <a href="https://apps.apple.com/ca/app/cvcalculator/id6759869222" class="official-store-badge app-store-badge" target="_blank" rel="noopener noreferrer" data-ga-event="app_store_click" data-ga-location="hero"><img src="/assets/cvcalculator-2/apple-app-store-badge.svg" alt="Download CVCalculator on the App Store"></a>
-            <a href="https://play.google.com/store/apps/details?id=com.dmccrory.cv_calculator" class="official-store-badge google-play-badge" target="_blank" rel="noopener noreferrer" data-ga-event="google_play_download_clicked" data-ga-platform="android" data-ga-destination_type="google_play" data-ga-page_type="homepage" data-ga-cta_id="hero_android_interest" data-ga-entry_point="hero" data-ga-event_property_id="cvcalculator"><img src="/assets/cvcalculator-2/google-play-badge.png" alt="Get CVCalculator on Google Play"></a>
-          </div>
-        <p class="cv2-small cv2-hero-education"><a href="/app-walkthrough" data-ga-event="walkthrough_click" data-ga-location="hero">See what to enter from your pension documents</a></p>
-        <p class="cv2-small">Available on iPhone, iPad and Android. Screens and features differ by platform.</p>
-        <p class="cv2-small">Need the calculation details? <a href="/commuted-value-calculator-canada">How a commuted value calculator works in Canada</a> &nbsp;·&nbsp; Deciding whether to elect? <a href="/should-i-take-my-commuted-value">Should I take my commuted value?</a> &nbsp;·&nbsp; Leaving work? <a href="/what-happens-to-db-pension-when-you-leave-employer-canada">What happens to your DB pension?</a> &nbsp;·&nbsp; Looking for your plan? <a href="#plan-guides">Browse pension plan guides</a>
-          </p>
-      </div>
-      <figure class="cv2-devices">
-        <div class="cv2-device-stage">
-          <img src="/assets/cvcalculator-2/iphone/hero-free-estimate.jpg" width="690" height="1500" alt="iPhone Results showing a masked, approximate pension estimate using synthetic inputs." class="cv2-phone" fetchpriority="high">
-          <img src="/assets/cvcalculator-2/ipad/01-Free-Estimate.webp" width="1000" height="1333" alt="Free Results on iPad, including valuation date and applied rate month." class="cv2-tablet" decoding="async">
+          <a href="#resources" class="cv2-primary">Explore pension guides</a>
+          <a href="/commuted-value-calculator-canada">How commuted value is calculated</a>
         </div>
-        <figcaption>Example on iPhone and iPad, not an official plan quotation.</figcaption>
-      </figure>
+        <p class="cv2-small">Your pension administrator confirms your official value and options. CVCalculator does not recommend whether to transfer your pension.</p>
+      </div>
+      <aside class="cv-education-paths" aria-labelledby="cv-education-paths-heading">
+        <h2 id="cv-education-paths-heading">Start with the document you have</h2>
+        <div><h3>Annual pension statement</h3><p>Find the lifetime pension you’ve already earned, not a projection that assumes more years of work.</p>
+          <a href="/app-walkthrough" data-ga-event="walkthrough_click" data-ga-location="hero">See what to look for on your statement</a></div>
+        <div><h3>Termination package</h3><p>Understand the deferred pension, any eligible transfer option, and the deadlines your plan gives you.</p>
+          <a href="/what-happens-to-db-pension-when-you-leave-employer-canada">Explore what happens when you leave</a></div>
+      </aside>
     </div>
   </section>
-  <!-- STATS -->
-  <div class="cv2-trust"><div class="container"><span>Start with your statement</span><span>See the rate month used</span><span>Compare before you decide</span></div></div>
 
   <!-- PENSION DECISION GUIDE -->
   <section class="features" id="resources" style="background: var(--navy-2);">
@@ -1414,18 +1417,16 @@
 
 
   <!-- FEATURES -->
-  <section class="cv2-section" id="features" aria-labelledby="cv2-features-heading">
+  <!-- PENSION COMPARISON EDUCATION -->
+  <section class="cv2-section" id="breakeven" aria-labelledby="cv2-comparison-heading">
     <div class="container">
-      <div class="cv2-kicker">Free and CV Pro</div>
-      <h2 id="cv2-features-heading">Discover for free. Go deeper with Pro.</h2>
-      <p>Free helps you understand your pension value. CV Pro adds deeper analysis, not a different calculation. The features below are shown on iPhone and iPad; Android features differ.</p>
-      <div class="cv2-split">
-        <article class="cv2-card"><span class="cv2-kicker">Included</span><h3>Free estimate</h3><p>See an approximate pension value, review the valuation date, rate month and assumptions, and save one estimate to revisit. The Free result hides some digits.</p></article>
-        <article class="cv2-card"><span class="cv2-kicker">Optional paid upgrade</span><h3>CV Pro</h3><p>See how different interest-rate assumptions affect your estimate, save more estimates to revisit, and export a PDF. Pro also shows the full calculated value and its breakdown.</p></article>
-      </div>
-      <a href="/app-walkthrough" class="cv2-text-link">See Free and CV Pro in the walkthrough →</a>
+      <div class="cv2-kicker">Pension education</div>
+      <h2 id="cv2-comparison-heading">Compare the options in context.</h2>
+      <p>A lifetime pension and an invested lump sum involve different risks. Learn how each can behave under the same assumptions.</p>
+      <a href="/deferred-pension-vs-commuted-value-canada#comparison-example" class="cv2-text-link">Read the educational comparison →</a>
     </div>
   </section>
+
   <!-- HOW IT WORKS -->
   <section class="cv2-section cv2-section-alt" id="how" aria-labelledby="cv2-how-heading">
     <div class="container">
@@ -1438,15 +1439,6 @@
         <article class="cv2-card"><span class="cv2-num" aria-hidden="true">3</span><h3>Save or explore</h3><p>Reopen a saved estimate or explore the optional inflation what-if and Pro analysis.</p></article>
       </div>
       <a href="/app-walkthrough" class="cv2-text-link" data-ga-event="walkthrough_click" data-ga-location="how">See the five-step walkthrough →</a>
-    </div>
-  </section>
-  <!-- PENSION COMPARISON EDUCATION -->
-  <section class="cv2-section" id="breakeven" aria-labelledby="cv2-comparison-heading">
-    <div class="container">
-      <div class="cv2-kicker">Pension education</div>
-      <h2 id="cv2-comparison-heading">Compare the options in context.</h2>
-      <p>A lifetime pension and an invested lump sum involve different risks. Learn how each can behave under the same assumptions.</p>
-      <a href="/deferred-pension-vs-commuted-value-canada#comparison-example" class="cv2-text-link">Read the educational comparison →</a>
     </div>
   </section>
 
@@ -1547,11 +1539,24 @@
   </section>
 
   <!-- CTA -->
+  <section class="cv2-section" id="features" aria-labelledby="cv2-features-heading">
+    <div class="container">
+      <div class="cv2-kicker">Optional tool</div>
+      <h2 id="cv2-features-heading">Estimate your pension value in the mobile app</h2>
+      <p>Free helps you understand your pension value. CV Pro adds deeper analysis, not a different calculation. The features below are shown on iPhone and iPad; Android features differ.</p>
+      <div class="cv2-split">
+        <article class="cv2-card"><span class="cv2-kicker">Included</span><h3>Free estimate</h3><p>See an approximate pension value, review the valuation date, rate month and assumptions, and save one estimate to revisit. The Free result hides some digits.</p></article>
+        <article class="cv2-card"><span class="cv2-kicker">Optional paid upgrade</span><h3>CV Pro</h3><p>See how different interest-rate assumptions affect your estimate, save more estimates to revisit, and export a PDF. Pro also shows the full calculated value and its breakdown.</p></article>
+      </div>
+      <a href="/app-walkthrough" class="cv2-text-link">See Free and CV Pro in the walkthrough →</a>
+    </div>
+  </section>
+
   <section id="download" class="cta-section">
     <div class="container">
       <div class="reveal">
-        <div class="eyebrow">Choose your platform</div>
-        <h2>Estimate today. Understand how your pension value may change. Make your decision with better context.</h2>
+        <div class="eyebrow">Mobile availability</div>
+        <h2>Find CVCalculator in your app store.</h2>
         <p>Get CVCalculator for iPhone, iPad or Android. Check your store listing for the features and purchase options on your device.</p>
         <div class="store-download-badges" style="display:flex; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap;">
           <a href="https://apps.apple.com/ca/app/cvcalculator/id6759869222" class="official-store-badge app-store-badge" target="_blank" rel="noopener noreferrer" data-ga-event="app_store_click" data-ga-location="download_section"><img src="/assets/cvcalculator-2/apple-app-store-badge.svg" alt="Download CVCalculator on the App Store"></a>
