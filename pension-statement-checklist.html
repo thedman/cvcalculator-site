@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'self' https://www.googletagmanager.com 'sha256-FWVhBgHJDW/n8DsulOKTHhiES0i7zqQxdLhI6Bty7iI=' 'sha256-IJ9KoDiFszeBkwNEoI0OuleR1GIMLVp0GGt/3JFdnI8=' 'sha256-iXaTkZuGEksLFQnWSSXSndSMiv8fc2h942WZScTetQ0=' 'sha256-EJbM0fkZdFp2C1fR0zZAva6oPU/owaC0nI63BMdb/OY=' 'sha256-x6KN3OIATvSUcW7JBlJCOs7vYYuV6Q5+huzJDYeNKpo='; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://developer.apple.com https://www.google-analytics.com https://www.googletagmanager.com; media-src 'self'; connect-src 'self' https://solitary-dream-576f.dmccrory.workers.dev https://shared-lead-registry-worker.dmccrory.workers.dev https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WEBYFNTP7N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WEBYFNTP7N');
+
+    // Delegated CTA click tracker — fires for any element with data-ga-event
+    document.addEventListener('click', function(e) {
+      var el = e.target.closest('[data-ga-event]');
+      if (!el || typeof gtag !== 'function') return;
+      var params = { event_category: 'engagement', page_path: window.location.pathname };
+      ['location', 'label', 'platform', 'destination_type', 'page_type', 'cta_id', 'entry_point', 'event_property_id', 'page_path'].forEach(function(key) {
+        var val = el.getAttribute('data-ga-' + key);
+        if (val) params[key] = val;
+      });
+      gtag('event', el.getAttribute('data-ga-event'), params);
+    });
+  </script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A plain-language checklist for reading a Canadian defined-benefit pension statement: earned pension, start date, payment option, and temporary bridge benefits.">
+<title>How to Read Your Defined-Benefit Pension Statement | CVCalculator</title>
+<link rel="canonical" href="https://cvcalculator.ca/pension-statement-checklist">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Which number on your pension statement should you use?">
+<meta property="og:description" content="A practical checklist for Canadian defined-benefit pension members, with a fictional worked example.">
+<meta property="og:url" content="https://cvcalculator.ca/pension-statement-checklist">
+<meta property="og:image" content="https://cvcalculator.ca/assets/cvcalculator-2/brand/social-share.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101c30;color:#fff6e5;font:1.1rem/1.65 system-ui,sans-serif}a{color:#f1cd8e;text-underline-offset:.2em}a:focus-visible{outline:3px solid #fff6e5;outline-offset:4px}header,main,footer{max-width:46rem;margin:auto;padding:1.25rem}h1,h2{line-height:1.2;letter-spacing:-.02em}h1{font-size:clamp(2rem,6vw,3.6rem);margin:.35em 0}h2{margin-top:1.7em}.eyebrow{font-weight:700;color:#f1cd8e}.card{padding:1rem 1.25rem;border:1px solid #bda575;border-radius:.75rem;background:#1a2941}li+li{margin-top:.75rem}.skip{position:absolute;top:-10rem}.skip:focus{top:.5rem;left:.5rem;background:#101c30;padding:.5rem}footer{font-size:.95rem}@media print{body,.card{background:white;color:black}a,.eyebrow{color:black}header,main,footer{padding:.5rem}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><nav aria-label="Main"><a href="/">CVCalculator · Pension education</a></nav></header>
+<main id="main">
+<p class="eyebrow">Canadian defined-benefit pensions</p>
+<h1>Which number on your pension statement should you use?</h1>
+<p>If you want to understand the pension you’ve already earned, start with the <strong>earned lifetime pension</strong>, not a projection that assumes more years of work. Here’s how to tell the numbers apart and what to check before using them in an estimate.</p>
+<h2>Start with the right document</h2>
+<ul>
+<li><strong>Still an active member?</strong> Start with your latest annual statement. Look for “accrued pension,” “pension earned to date,” or a row showing what you’d receive if you stopped earning service at the statement date.</li>
+<li><strong>Already left the plan?</strong> Start with your termination statement or pension options package. Look for the lifetime pension you’ve earned and its stated start date. Keep any lump-sum quote separate from the monthly or annual pension payment.</li>
+</ul>
+<h2>Four things to check</h2>
+<ol>
+<li><strong>Amount and frequency.</strong> Find the before-tax amount and check whether it’s monthly or annual. Don’t treat a future-service projection as an earned pension.</li>
+<li><strong>Payment start and option.</strong> Keep the amount paired with its stated start date and payment option. A different start date or survivor option can mean a different pension amount.</li>
+<li><strong>Temporary bridge.</strong> Some plans pay an extra benefit for a limited period. Check whether it’s already included in the displayed total, and when it ends under your plan. Don’t count it twice or assume it ends when your CPP starts.</li>
+<li><strong>Pension increases.</strong> Look for any rules about increases before payments start and after they begin. If the statement is unclear, ask the administrator what applies rather than guessing.</li>
+</ol>
+<section class="card" aria-labelledby="example">
+<h2 id="example" style="margin-top:0">A fictional example</h2>
+<p>Alex’s statement shows <strong>$2,000 a month for life starting July 2036</strong> based on service earned so far. Another row shows <strong>$3,200 a month</strong> if Alex keeps working to the projected retirement date.</p>
+<p>To explore the pension already earned, Alex starts with <strong>$2,000 a month</strong> and keeps the July 2036 start date and the payment option from that same row. The $3,200 projection answers a different question.</p>
+</section>
+<h2>When you’re ready to try an estimate</h2>
+<p><a href="/app-walkthrough" data-ga-event="walkthrough_click" data-ga-location="pension_statement_checklist">Follow the CVCalculator walkthrough</a> to see how statement details turn into an approximate commuted-value estimate. You don’t need an existing lump-sum quote to get started. The walkthrough shows iPhone screens; Android screens and features may differ.</p>
+<p>CVCalculator is independent and is not endorsed by any pension administrator. Estimates are educational, not official valuations or recommendations to transfer. Your administrator can confirm your amounts, eligibility and options.</p>
+<p>Need to find your plan documents? See <a href="https://www.fsrao.ca/consumers/pensions/accessing-additional-information-about-your-pension-plan">FSRA’s Ontario guidance on accessing pension plan information</a>.</p>
+</main>
+<footer><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></footer>
+</body>
+</html>
