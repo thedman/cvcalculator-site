@@ -39,7 +39,7 @@
   <meta name="twitter:image" content="https://cvcalculator.ca/favicon-192x192.png" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -149,20 +149,18 @@
   ]}
   </script>
   <link rel="stylesheet" href="/cv-ux.css" />
+  <link rel="stylesheet" href="/assets/cvcalculator-2/refresh.css" />
   <link rel="stylesheet" href="/cv-assistant.css">
   <script src="/cv-assistant.js" defer></script>
 </head>
-<body>
+<body class="cv-reading">
 <a href="#main-content" class="cv-skip-link">Skip to content</a>
 
 <nav class="cv-site-nav" aria-label="Main navigation">
-  <a href="/" class="nav-logo">
-    <div class="nav-logo-icon">CV</div>
-    <span class="nav-logo-text">CVCalculator</span>
-  </a>
+  <a href="/" class="nav-logo"><img class="cv-concept-a-logo" src="/assets/cvcalculator-2/brand/brand-logo-light.svg" width="521" height="90" alt="CVCalculator"></a>
 
 
-    <div class="cv-nav-links"><a href="/#resources">Learn</a><a href="/#plan-guides">Plan guides</a><a href="/#download" class="nav-cta">Get the app</a></div>
+    <div class="cv-nav-links"><a href="/#resources">Learn</a><a href="/#plan-guides">Plan guides</a><a href="/#download">Get the app</a></div>
 </nav>
 <main id="main-content">
 
@@ -219,7 +217,7 @@
 
     <h2>Worked example — mid-career OMERS member</h2>
     <div class="callout" style="background:var(--navy-3);border-left-color:var(--gold);">
-      <p style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-3);margin-bottom:10px;">Illustrative scenario — Maria, age 45, paramedic</p>
+      <p class="reading-label">Illustrative scenario — Maria, age 45, paramedic</p>
       <p>Maria has been a paramedic with an OMERS-participating employer for 17 years. She accepts a senior role at a private clinic that does not participate in OMERS. She is fully vested, with an accrued OMERS pension of <strong>$28,500/year</strong>, payable from age 65 (with reductions available earlier). Her OMERS option statement quotes a commuted value of <strong>$465,000</strong>.</p>
       <p><strong>Simplified split:</strong> assume Maria is 45 at transfer and her normalized lifetime benefits are $28,500, with no other section 8517 adjustments. The table factor is 9.0: $28,500 × 9.0 = <strong>$256,500</strong>. For an assumed $465,000 CV, the excess is <strong>$208,500</strong>. Actual tax and any RRSP deduction depend on her circumstances; these figures do not estimate her final tax bill. See <a href="https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8517.html" rel="noopener noreferrer">section 8517</a>.</p>
       <p><strong>Her process:</strong> compare retained income and survivor protections with several investment, inflation and fee scenarios. Do not infer a winning option from a single return assumption or from this simplified split.</p>
@@ -274,27 +272,27 @@
 
     <h2>Decision checklist — OMERS members</h2>
     <p>This is not a scoring system. It is a way to surface what actually matters in your situation before you sit down with an advisor.</p>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 28px;">
-      <div style="background:var(--navy-2);border:1.5px solid rgba(58,122,58,0.25);border-radius:12px;padding:20px;">
-        <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:#3a7a3a;margin-bottom:12px;">Lean toward the OMERS commuted value if…</div>
-        <ul style="list-style:none;padding:0;margin:0;">
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have confirmed eligibility for the ordinary CV route</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have a long compounding runway</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have a steady investment track record</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have unused RRSP room to absorb taxable cash</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Estate transferability matters to you</li>
-          <li style="padding:6px 0;font-size:0.88rem;color:var(--text-2);">☐ You are not relying on a survivor benefit</li>
+    <div class="comparison-grid">
+      <div class="comparison-card">
+        <div class="reading-label">Lean toward the OMERS commuted value if…</div>
+        <ul>
+          <li>☐ You have confirmed eligibility for the ordinary CV route</li>
+          <li>☐ You have a long compounding runway</li>
+          <li>☐ You have a steady investment track record</li>
+          <li>☐ You have unused RRSP room to absorb taxable cash</li>
+          <li>☐ Estate transferability matters to you</li>
+          <li>☐ You are not relying on a survivor benefit</li>
         </ul>
       </div>
-      <div style="background:var(--navy-2);border:1.5px solid rgba(138,109,47,0.25);border-radius:12px;padding:20px;">
-        <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:#8a6d2f;margin-bottom:12px;">Lean toward the deferred OMERS pension if…</div>
-        <ul style="list-style:none;padding:0;margin:0;">
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You are within 10 years of retirement</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Family longevity is well above average</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You place high value on OMERS' indexation history</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ A spouse depends on a survivor benefit</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Investment volatility tolerance is low</li>
-          <li style="padding:6px 0;font-size:0.88rem;color:var(--text-2);">☐ You have no RRSP room to offset taxable cash</li>
+      <div class="comparison-card">
+        <div class="reading-label">Lean toward the deferred OMERS pension if…</div>
+        <ul>
+          <li>☐ You are within 10 years of retirement</li>
+          <li>☐ Family longevity is well above average</li>
+          <li>☐ You place high value on OMERS' indexation history</li>
+          <li>☐ A spouse depends on a survivor benefit</li>
+          <li>☐ Investment volatility tolerance is low</li>
+          <li>☐ You have no RRSP room to offset taxable cash</li>
         </ul>
       </div>
     </div>

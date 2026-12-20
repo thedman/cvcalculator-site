@@ -30,7 +30,7 @@
   <link rel="canonical" href="https://cvcalculator.ca/should-i-take-my-commuted-value" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -135,20 +135,18 @@
   ]}
   </script>
   <link rel="stylesheet" href="/cv-ux.css" />
+  <link rel="stylesheet" href="/assets/cvcalculator-2/refresh.css" />
   <link rel="stylesheet" href="/cv-assistant.css">
   <script src="/cv-assistant.js" defer></script>
 </head>
-<body>
+<body class="cv-reading">
 <a href="#main-content" class="cv-skip-link">Skip to content</a>
 
 <nav class="cv-site-nav" aria-label="Main navigation">
-  <a href="/" class="nav-logo">
-    <div class="nav-logo-icon">CV</div>
-    <span class="nav-logo-text">CVCalculator</span>
-  </a>
+  <a href="/" class="nav-logo"><img class="cv-concept-a-logo" src="/assets/cvcalculator-2/brand/brand-logo-light.svg" width="521" height="90" alt="CVCalculator"></a>
 
 
-    <div class="cv-nav-links"><a href="/#resources">Learn</a><a href="/#plan-guides">Plan guides</a><a href="/#download" class="nav-cta">Get the app</a></div>
+    <div class="cv-nav-links"><a href="/#resources">Learn</a><a href="/#plan-guides">Plan guides</a><a href="/#download">Get the app</a></div>
 </nav>
 <main id="main-content">
 
@@ -156,7 +154,7 @@
   <div class="container">
     <div class="eyebrow">Commuted Value Decision · Canada</div>
     <h1>Should I take my commuted value or keep my defined benefit pension?</h1>
-    <p class="intro">This is one of the most significant financial decisions a Canadian employee can face — and there's no universal right answer. Start by knowing your number: use our <a href="/" style="color:#6b5320;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(107,83,32,0.3);">commuted value of pension calculator</a> to estimate your DB pension lump sum, then compare the break-even age, LIRA limit, tax impact, investment risk, and personal factors below.</p>
+    <p class="intro">This is one of the most significant financial decisions a Canadian employee can face — and there's no universal right answer. Start by knowing your number: use our <a href="/">commuted value of pension calculator</a> to estimate your DB pension lump sum, then compare the break-even age, LIRA limit, tax impact, investment risk, and personal factors below.</p>
     <div class="meta">By the CVCalculator Team · Updated November 15, 2026 · 10 min read</div>
   </div>
 </div>
@@ -249,29 +247,29 @@
 
     <h2>Decision checklist — which way do you lean?</h2>
     <p>This isn't a scoring system — it's a structured way to surface the factors most relevant to your situation before speaking to an advisor.</p>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 28px;">
-      <div style="background:var(--navy-2);border:1.5px solid rgba(58,122,58,0.25);border-radius:12px;padding:20px;">
-        <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:#3a7a3a;margin-bottom:12px;">Lean toward taking the CV if…</div>
-        <ul style="list-style:none;padding:0;margin:0;">
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You are younger than 55</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have 10+ years to retirement</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have a consistent investment track record</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Your family has average or below-average longevity</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Your pension has no inflation indexation</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have unused RRSP room to offset the tax hit</li>
-          <li style="padding:6px 0;font-size:0.88rem;color:var(--text-2);">☐ You are single or your spouse has their own income</li>
+    <div class="comparison-grid">
+      <div class="comparison-card">
+        <div class="reading-label">Lean toward taking the CV if…</div>
+        <ul>
+          <li>☐ You are younger than 55</li>
+          <li>☐ You have 10+ years to retirement</li>
+          <li>☐ You have a consistent investment track record</li>
+          <li>☐ Your family has average or below-average longevity</li>
+          <li>☐ Your pension has no inflation indexation</li>
+          <li>☐ You have unused RRSP room to offset the tax hit</li>
+          <li>☐ You are single or your spouse has their own income</li>
         </ul>
       </div>
-      <div style="background:var(--navy-2);border:1.5px solid rgba(138,109,47,0.25);border-radius:12px;padding:20px;">
-        <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:#8a6d2f;margin-bottom:12px;">Lean toward keeping the pension if…</div>
-        <ul style="list-style:none;padding:0;margin:0;">
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You are 58 or older</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Your family routinely lives past 85</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have low tolerance for investment volatility</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Your pension is indexed to inflation</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ A spouse depends on your survivor benefit</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have no RRSP room and a large taxable cash amount</li>
-          <li style="padding:6px 0;font-size:0.88rem;color:var(--text-2);">☐ You value guaranteed income over flexibility</li>
+      <div class="comparison-card">
+        <div class="reading-label">Lean toward keeping the pension if…</div>
+        <ul>
+          <li>☐ You are 58 or older</li>
+          <li>☐ Your family routinely lives past 85</li>
+          <li>☐ You have low tolerance for investment volatility</li>
+          <li>☐ Your pension is indexed to inflation</li>
+          <li>☐ A spouse depends on your survivor benefit</li>
+          <li>☐ You have no RRSP room and a large taxable cash amount</li>
+          <li>☐ You value guaranteed income over flexibility</li>
         </ul>
       </div>
     </div>
@@ -309,7 +307,7 @@
     </div>
 
     <div class="callout" style="margin-top:40px;">
-      <p style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-3);margin-bottom:8px;">Also by the same developer</p>
+      <p class="reading-label">Also by the same developer</p>
       <p><strong>Facing a mortgage renewal at the same time?</strong> Leaving an employer in your 50s often coincides with a mortgage renewal window — and that decision deserves the same rigour as this one. <a href="https://renewaliq.ca" target="_blank" rel="noopener noreferrer">RenewalIQ</a> models your renewal options — compare lender offers, calculate IRD penalties, and find your real best rate — with the same private, no-referral approach as CVCalculator.</p>
     </div>
 
@@ -319,7 +317,7 @@
 <div style="padding:56px 0;background:var(--navy);border-top:1px solid var(--border-2);border-bottom:1px solid var(--border-2);">
   <div class="container" style="max-width:560px;text-align:center;">
     <div class="eyebrow">Stay Informed</div>
-    <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--text-1);margin:12px 0 14px;">Get notified when CIA rates change</h2>
+    <h2 class="rate-updates-title">Get notified when CIA rates change</h2>
     <p style="font-size:0.9rem;color:var(--text-2);line-height:1.8;margin-bottom:24px;">CIA i₁ and i₂ rates move monthly and directly affect your commuted value. We'll let you know when they change.</p>
     <form data-lead-capture data-cta-location="article_rate_updates" data-page-type="article" data-cta-id="article_email_capture" data-entry-point="rate_updates_section" data-success-target="cv-sub-ty-1" data-error-target="cv-sub-err-1" novalidate style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
       <label for="email-cv-sub-err-1" class="cv-email-label">Email address (required)</label>

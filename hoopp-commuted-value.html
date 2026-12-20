@@ -39,7 +39,7 @@
   <meta name="twitter:image" content="https://cvcalculator.ca/favicon-192x192.png" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -150,20 +150,18 @@
   ]}
   </script>
   <link rel="stylesheet" href="/cv-ux.css" />
+  <link rel="stylesheet" href="/assets/cvcalculator-2/refresh.css" />
   <link rel="stylesheet" href="/cv-assistant.css">
   <script src="/cv-assistant.js" defer></script>
 </head>
-<body>
+<body class="cv-reading">
 <a href="#main-content" class="cv-skip-link">Skip to content</a>
 
 <nav class="cv-site-nav" aria-label="Main navigation">
-  <a href="/" class="nav-logo">
-    <div class="nav-logo-icon">CV</div>
-    <span class="nav-logo-text">CVCalculator</span>
-  </a>
+  <a href="/" class="nav-logo"><img class="cv-concept-a-logo" src="/assets/cvcalculator-2/brand/brand-logo-light.svg" width="521" height="90" alt="CVCalculator"></a>
 
 
-    <div class="cv-nav-links"><a href="/#resources">Learn</a><a href="/#plan-guides">Plan guides</a><a href="/#download" class="nav-cta">Get the app</a></div>
+    <div class="cv-nav-links"><a href="/#resources">Learn</a><a href="/#plan-guides">Plan guides</a><a href="/#download">Get the app</a></div>
 </nav>
 <main id="main-content">
 
@@ -224,7 +222,7 @@
 
     <h2 id="guide-worked-example-mid-career-hoopp-member">Worked example — mid-career HOOPP member</h2>
     <div class="callout" style="background:var(--navy-3);border-left-color:var(--gold);">
-      <p style="font-family:'DM Mono',monospace;font-size:0.55rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-3);margin-bottom:10px;">Illustrative scenario — Priya, age 44, registered nurse</p>
+      <p class="reading-label">Illustrative scenario — Priya, age 44, registered nurse</p>
       <p>Priya has worked for an Ontario hospital that participates in HOOPP for 16 years. She accepts a director-level role at a private health technology company that does not participate in HOOPP. She is fully vested. Her best five consecutive years of earnings averaged $92,000/year. At termination, HOOPP calculates her accrued annual pension at approximately <strong>$25,000/year</strong>, payable from age 60 without early retirement adjustment. Her HOOPP option statement quotes a commuted value of <strong>$395,000</strong>.</p>
       <p><strong>Simplified split:</strong> assume Priya is 44 at transfer and her normalized annual lifetime benefits are $25,000, with no other section 8517 adjustments. The table factor is 9.0: $25,000 × 9.0 = <strong>$225,000</strong>. For an assumed $395,000 CV, the excess is <strong>$170,000</strong>. Her actual tax and any RRSP deduction require an individual calculation.</p>
       <p><strong>Her process:</strong> compare the official pension options with several investment and inflation scenarios. This example does not establish a return threshold at which a transfer is preferable.</p>
@@ -280,27 +278,27 @@
 
     <h2>Decision checklist — HOOPP members</h2>
     <p>This is not a scoring system. It is a way to surface what actually matters in your situation before you sit down with an advisor.</p>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 28px;">
-      <div style="background:var(--navy-2);border:1.5px solid rgba(58,122,58,0.25);border-radius:12px;padding:20px;">
-        <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:#3a7a3a;margin-bottom:12px;">Lean toward the HOOPP commuted value if…</div>
-        <ul style="list-style:none;padding:0;margin:0;">
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You are well under 55 at termination</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have a long compounding runway ahead</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have unused RRSP room to absorb taxable cash</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You have a disciplined long-term investment approach</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Estate transferability is a priority</li>
-          <li style="padding:6px 0;font-size:0.88rem;color:var(--text-2);">☐ Your spouse has their own retirement income</li>
+    <div class="comparison-grid">
+      <div class="comparison-card">
+        <div class="reading-label">Lean toward the HOOPP commuted value if…</div>
+        <ul>
+          <li>☐ You are well under 55 at termination</li>
+          <li>☐ You have a long compounding runway ahead</li>
+          <li>☐ You have unused RRSP room to absorb taxable cash</li>
+          <li>☐ You have a disciplined long-term investment approach</li>
+          <li>☐ Estate transferability is a priority</li>
+          <li>☐ Your spouse has their own retirement income</li>
         </ul>
       </div>
-      <div style="background:var(--navy-2);border:1.5px solid rgba(138,109,47,0.25);border-radius:12px;padding:20px;">
-        <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:#8a6d2f;margin-bottom:12px;">Lean toward the deferred HOOPP pension if…</div>
-        <ul style="list-style:none;padding:0;margin:0;">
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You are within 10–12 years of age 60</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Family longevity is above average</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ You value HOOPP's indexation track record</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ A spouse or partner depends on a survivor benefit</li>
-          <li style="padding:6px 0;border-bottom:1px solid var(--border-2);font-size:0.88rem;color:var(--text-2);">☐ Investment volatility would cause you to make poor decisions</li>
-          <li style="padding:6px 0;font-size:0.88rem;color:var(--text-2);">☐ You have little or no RRSP room to offset taxable cash</li>
+      <div class="comparison-card">
+        <div class="reading-label">Lean toward the deferred HOOPP pension if…</div>
+        <ul>
+          <li>☐ You are within 10–12 years of age 60</li>
+          <li>☐ Family longevity is above average</li>
+          <li>☐ You value HOOPP's indexation track record</li>
+          <li>☐ A spouse or partner depends on a survivor benefit</li>
+          <li>☐ Investment volatility would cause you to make poor decisions</li>
+          <li>☐ You have little or no RRSP room to offset taxable cash</li>
         </ul>
       </div>
     </div>
