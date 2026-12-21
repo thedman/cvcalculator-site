@@ -4,6 +4,8 @@
 
 **Created:** 2026-07
 
+**Last reconciled:** December 21, 2026 (America/Toronto)
+
 **Review Window:** Quarterly
 
 **Status:** Active
@@ -30,49 +32,54 @@ It is an execution planning document, not a publication quota. The operating pos
 
 - 2026-08-14 - Homepage resource hierarchy reorganized around decision resources, pension-plan guides, and supporting technical resources based on landing-page acquisition evidence. Deployed in `b429069`; observe before further homepage optimization.
 
+- December 20, 2026 — Published the pension statement checklist (`c9b9f40`) and UPP guide (`bb684bf`); refreshed Federal content through `5890128` without resetting its independent experiment.
+- December 21, 2026 — Published LAPP (`a41946e`), bringing the plan-guide inventory to nine. Production verification and LAPP indexing submission completed; indexing completion is not assumed.
+- CVCalculator 2.0 — Public iPhone/iPad version verified through Apple lookup; Android 2.0.0 (19) full production rollout recorded December 20. Platform capabilities and release-evidence qualifications are documented in the SEO roadmap.
+
 ## Initiative 1: CVCalculator
 
 ### SEO Growth Round 2 - Pension Plan Cluster Expansion
 
-Status: Active.
+Status: Active observation and research planning. Current inventory and release evidence are reconciled in the [SEO growth roadmap](seo-growth-roadmap.md#current-content-and-product-checkpoint--december-21-2026). That record supersedes the earlier Ontario Teachers'-only immediate actions and candidate queue; historical metrics remain intact.
 
-Objective: expand topical authority through additional high-quality pension-plan guides.
+Nine plan guides are published: OMERS, HOOPP, Ontario Teachers', OPTrust, Ontario PSPP / OPB, Federal Public Service, CAAT, UPP and Alberta LAPP. The December 20 statement checklist is a supporting educational resource, not a tenth plan guide. CVCalculator 2.0 and the statement-driven walkthrough support this education-first journey, with platform differences and plan-specific model limits retained.
 
-Success is measured by increasing distributed acquisition rather than homepage growth alone.
+Objective: strengthen qualified discovery and useful engagement across existing landing pages while researching differentiated provincial opportunities. Success is distributed acquisition and relevant engagement, not publication count or a presumed app-release lift.
 
 ### Immediate Actions: Next 2 Weeks
 
-- Allow the newly published Ontario Teachers' guide to collect Search Console data.
-- Monitor indexing and early query discovery for the Ontario Teachers' page.
-- Continue monthly Search Console baseline tracking.
-- Avoid further edits to the Ontario Teachers' guide unless a technical issue appears.
+- Observe the published UPP and LAPP pages, their discovery links and statement-checklist journey using existing authorized GSC/GA4 access and settled windows.
+- Preserve the independent Federal indexing experiment. A content refresh or this roadmap update does not reset or close that gate.
+- Continue monthly baseline tracking across all nine guides and supporting resources, including Ontario Teachers'. Distinguish measured results from absent/suppressed rows.
+- Carry forward CAAT's recorded checkpoints; its December 11 review date has passed, but completion is not asserted without evidence.
+- Retain CVCalculator 2.0's released-platform distinctions. An app estimate is educational, not an official administrator quote or certified support for every named plan. Do not imply LAPP funding-basis compatibility.
+- Prepare research briefs for Alberta PSPP and ATRF only when separately authorized. This documentation task authorizes no additional article, product change or indexing request.
 
-### 30-Day Review
+### Existing Observation and Review Gates
 
-Evaluate:
+| Workstream | Existing checkpoint dates | Action / constraint |
+|---|---|---|
+| CAAT | December 11, 2026 (28 days); February 11, 2027 (90 days) | Keep the November 13 start. Establish whether the earlier review occurred before recording an outcome; do not restart it. |
+| UPP | January 17, 2027 (28 days); March 20, 2027 (90 days) | Existing device-local one-run reviews; December 20 publication start. |
+| LAPP | January 18, 2027 (28 days); March 21, 2027 (90 days) | Existing device-local one-run reviews; December 21 publication start. |
+| Federal | Separately governed indexing observation gate | Preserve its existing instructions and status; no replacement dates or new submission here. |
+| Statement checklist | Evaluate alongside UPP's January 17 / March 20 reviews | Supporting journey measurement, not a new independently scheduled experiment. |
 
-- OTPP impressions.
-- OTPP clicks.
-- OTPP average position.
-- Internal link contribution from homepage, OMERS, and HOOPP.
-- Homepage click share.
-- Unique landing pages with at least 10 organic clicks per month.
+All dated performance windows use America/Toronto and settled data; device-local scheduling requires device availability. No automation is created, changed or removed by this patch. Technical/source maintenance reviews in individual guide QA records remain separate from performance observation and are not rescheduled here.
 
-Decision: proceed with the next pension-plan guide only if:
+Review indexing/canonical status, relevant query growth, impressions/clicks/CTR/position, organic landing and engaged sessions, checklist/walkthrough activity, homepage click share, unique landing pages with at least 10 organic clicks per month, and destination/platform-qualified store intent. The 10-click measure remains an evaluation criterion, not a claim that every new guide already meets it. At 90 days compare settled 28-day cohorts and query/landing-page cannibalization. Store intent is not installs, revenue or causal attribution to an app release.
 
-- Search Console supports adjacent demand.
-- Existing pages have stabilized.
-- The editorial readiness gate is satisfied.
+### Research Candidate Queue
 
-### Candidate Queue
+This queue supersedes the historical PSPP/LAPP/OPTrust/Federal/UPP list; all those existing guide workstreams are already published. Ordering is a research priority, not a publication commitment:
 
-This is a candidate queue, not a publication commitment. Ordering may change based on evidence.
+1. Alberta Public Service Pension Plan (PSPP), distinct from the published Ontario PSPP guide.
+2. ATRF's Teachers' Pension Plan and Independent School Teachers' Pension Plan audiences.
+3. Alberta Management Employees Pension Plan (MEPP).
+4. Alberta Special Forces Pension Plan (SFPP).
+5. Further provincial opportunities supported by distinct audiences, authoritative sources and educational differentiation.
 
-1. PSPP.
-2. LAPP.
-3. OPTrust.
-4. Federal Public Service.
-5. UPP.
+Use the [Alberta opportunity research](alberta-content-opportunities.md), then verify each plan independently. Existing GSC impressions are useful evidence, not an absolute prerequisite for entering a new geographical market. No invented volumes, copied provincial rules, blanket calculator compatibility or fixed publishing cadence. Any additional article development or publication requires separate authorization.
 
 ## Initiative 2: RenewalIQ
 

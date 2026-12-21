@@ -6,15 +6,59 @@ This document is the primary SEO growth planning record for CVCalculator.ca.
 
 It captures strategic decisions, measurement baselines, quality gates, and review criteria for organic acquisition work. Production implementation details remain in the root HTML files, `sitemap.xml`, `robots.txt`, `README.md`, `CLAUDE.md`, and `AGENTS.md`.
 
-## Publication checkpoint — December21,2026
+## Current content and product checkpoint — December 21, 2026
 
-This checkpoint supersedes the historical next-guide candidate list below. UPP was published December20,2026 (`bb684bffbe3f89f93954e560ecbfeb72d3abfe79`); LAPP Alberta publication date is December21,2026 at `/lapp-commuted-value`, through this authorized release. Deployment confirmation belongs in the release completion evidence. UPP and LAPP use independent observation windows; the Federal guide and its indexing experiment remain unchanged.
+This checkpoint supersedes the historical candidate queue and immediate actions below; it does not replace the historical metrics. Reconciled against production commit `a41946e73c66c359abad8b7e6a7f1a73e5ad5bcd`. All dates for observation windows use America/Toronto.
 
-LAPP day0 is December21,2026, America/Toronto. Observe at28days on January18,2027 (initial cohortDecember21–January17) and90days on March21,2027 (initial cohortDecember21–March20), using settled data and recording freshness. Review indexing/canonical status, relevant queries, impressions/clicks/CTR/position, organic landing/engaged sessions, checklist/walkthrough engagement and platform-qualified store intent. At90days compare settled28day cohorts and landing-page overlap. Suppressed rows are not zero; store clicks are not installs or sales. Keep the disclosed funding-basis/model limitation in interpretation.
+### Published pension-plan inventory: nine guides
 
-Next **research candidates**, not automatically authorized articles: (1) Alberta Public Service Pension Plan (PSPP), clearly distinguished from Ontario PSPP; (2) ATRF's Teachers' and Independent School Teachers' pension audiences, with their plan identities separated. See `alberta-content-opportunities.md` for dated membership evidence and qualifications. Investigate each plan's own legal, retirement, valuation and model-representation provisions; do not copy LAPP's rules or imply compatibility.
+| Published guide | Canonical URL |
+|---|---|
+| OMERS | https://cvcalculator.ca/omers-commuted-value |
+| HOOPP | https://cvcalculator.ca/hoopp-commuted-value |
+| Ontario Teachers' | https://cvcalculator.ca/ontario-teachers-commuted-value |
+| OPTrust | https://cvcalculator.ca/optrust-commuted-value |
+| Ontario PSPP / OPB | https://cvcalculator.ca/pspp-ontario-commuted-value |
+| Federal Public Service | https://cvcalculator.ca/federal-public-service-pension-transfer-value |
+| CAAT — DBplus / DBprime | https://cvcalculator.ca/caat-commuted-value |
+| University Pension Plan Ontario (UPP) | https://cvcalculator.ca/upp-commuted-value |
+| Alberta Local Authorities Pension Plan (LAPP) | https://cvcalculator.ca/lapp-commuted-value |
 
-Existing Search Console demand informs priorities but is not an absolute prerequisite for entering a new province. Verified audience, differentiated educational value, authoritative sources and an attainable search-intent opportunity may support deliberate geographical expansion. No invented search volumes or fixed publication cadence.
+The Federal guide was first published August 13, 2026 and substantively refreshed December 20 (`5890128` merge); its separate indexing experiment is preserved. UPP was published December 20 (`bb684bf`); LAPP was published December 21 (`a41946e`). Both Pages deployments and production content were verified. LAPP's Google indexing request was confirmed; submission is not proof of completed indexing or Google's selected canonical. The same distinction applies to other release records.
+
+The [pension statement checklist](https://cvcalculator.ca/pension-statement-checklist) is a published supporting educational resource, not a tenth plan guide. It was published December 20 in `c9b9f40`. Its earned-pension versus projected-pension guidance supports the homepage, walkthrough, methodology and plan-guide journeys. It is not a web calculator or proof that the app represents every plan feature.
+
+### CVCalculator 2.0 release alignment
+
+- **iPhone/iPad:** public Apple lookup verifies version 2.0. Its release timestamp is December 16, 2026 at 02:49:22 UTC (December 15 at 21:49:22 in Toronto). Source: https://itunes.apple.com/lookup?id=6759869222&country=ca, checked December 21. Do not confuse the UTC store timestamp with an observation-window start.
+- **Android:** the companion repository's `acceptance/19/README.md` release-operator record reports 2.0.0 (19) available at 100% production rollout on December 20. This supersedes earlier Alpha/review-only notes and the older local `pubspec.yaml` build number. The publicly cached Play listing still shows older maintenance copy; it is not evidence that every viewer received the new artwork or of cross-platform feature parity.
+- The live [app walkthrough](https://cvcalculator.ca/app-walkthrough) explains the statement-driven workflow: match the earned pension amount to its start date and payment option, then review dates and assumptions. Free and CV Pro use the same calculation; Pro adds detail and analysis. Screenshots and feature descriptions are platform-specific. No universal pension-plan certification, administrator endorsement or LAPP funding-basis calculation compatibility is implied.
+
+### Existing observation checkpoints — preserve independent gates
+
+| Workstream | Existing start / milestone | 28-day checkpoint | 90-day checkpoint | Status / boundary |
+|---|---|---|---|---|
+| CAAT | November 13, 2026 publication | December 11, 2026 | February 11, 2027 | Recorded in [CAAT QA](caat-guide-qa.md); the first date has passed, but completion/results are not established here. Do not silently mark it complete or restart the window. |
+| UPP | December 20, 2026 publication | January 17, 2027 | March 20, 2027 | Existing device-local, one-run reviews remain scheduled; see [UPP QA](upp-guide-qa.md). |
+| LAPP | December 21, 2026 publication | January 18, 2027 | March 21, 2027 | Existing device-local, one-run reviews remain scheduled; see [LAPP QA](lapp-guide-qa.md). Device availability applies. |
+| Federal | Original publication and separately governed indexing experiment; December 20 content refresh | Existing gate unchanged | Existing gate unchanged | Do not close, reset, reindex or invent replacement dates through this roadmap patch. |
+| Statement checklist | December 20, 2026 publication | Review its contribution alongside the January 17 UPP checkpoint | Review alongside March 20 | Supporting measurement alignment only; no separate automation or new experiment is created. |
+
+UPP's initial 28-day cohort is December 20–January 16 and its initial 90-day cohort ends March 19. LAPP's initial cohorts are December 21–January 17 and December 21–March 20. Use settled data and disclose lag rather than assuming the entire cohort is available on checkpoint morning. Do not reset these starts for this documentation update or for future routine sitemap changes.
+
+At each relevant review, record exact windows, source freshness, indexing/canonical status, query relevance, impressions, clicks, CTR, position, organic landing and engaged sessions, checklist/walkthrough engagement and platform-qualified store intent. At 90 days compare independent settled 28-day windows and query/landing-page overlap. Suppressed rows are not zero, clicks are not installs or sales, and the historical June baseline is not a current traffic forecast. Preserve LAPP's legislative commencement, future-enhancement and model limitations. No app-release uplift or conversion causality is established merely by publication.
+
+### Next research candidates
+
+1. **Alberta PSPP** — clearly distinguish it from the already published Ontario PSPP / OPB guide.
+2. **ATRF** — distinguish the Teachers' Pension Plan and Independent School Teachers' Pension Plan audiences from Ontario Teachers'.
+3. **MEPP** — Alberta Management Employees Pension Plan.
+4. **SFPP** — Alberta Special Forces Pension Plan.
+5. **Further provincial opportunities** — prioritize distinct audiences and verifiable educational gaps; assess each plan independently.
+
+This is a research queue, not authorization to draft, implement or publish another article. See [Alberta opportunities](alberta-content-opportunities.md) for dated membership evidence and [LAPP verification](lapp-source-verification.md) for reusable research qualifications. Investigate each candidate's own governance, retirement, portability, valuation, indexing, locking-in, tax treatment and released-model fit. Do not copy LAPP's rules, use Ontario assumptions for Alberta, or invent search volumes.
+
+Existing GSC demand informs priorities but is not an absolute prerequisite for entering a new province. Verified audience, differentiated educational value, authoritative sources and an attainable search-intent opportunity can support deliberate geographical expansion. Publication remains quality-gated and separately owner-authorized, with no fixed article quota.
 
 ## SEO Growth Round 1 - Closed
 
@@ -95,7 +139,7 @@ This KPI must be interpreted as a pair. A falling homepage share is positive onl
 
 Track unique landing pages with at least 10 organic clicks per month.
 
-Current baseline:
+Historical June 2026 baseline:
 
 - Homepage
 - LIRA
@@ -117,7 +161,9 @@ A new pension-plan guide should begin only when:
 
 Do not publish plan guides on a fixed cadence if the evidence or quality gate is not met.
 
-### Plan-Guide Expansion Checkpoint - August 2026
+### Plan-Guide Expansion Checkpoint - August 2026 (historical)
+
+The following records the August decision context, not the December 21 publication inventory or active candidate queue.
 
 The Federal Public Service Pension Plan transfer value guide was published on August 13, 2026 in commit `e7b1132`, expanding the plan-specific cluster beyond Ontario. Current published sequence: OMERS -> HOOPP -> Ontario Teachers' -> Federal Public Service.
 
