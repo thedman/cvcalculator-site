@@ -6,6 +6,16 @@ This document is the primary SEO growth planning record for CVCalculator.ca.
 
 It captures strategic decisions, measurement baselines, quality gates, and review criteria for organic acquisition work. Production implementation details remain in the root HTML files, `sitemap.xml`, `robots.txt`, `README.md`, `CLAUDE.md`, and `AGENTS.md`.
 
+## Publication checkpoint — December21,2026
+
+This checkpoint supersedes the historical next-guide candidate list below. UPP was published December20,2026 (`bb684bffbe3f89f93954e560ecbfeb72d3abfe79`); LAPP Alberta publication date is December21,2026 at `/lapp-commuted-value`, through this authorized release. Deployment confirmation belongs in the release completion evidence. UPP and LAPP use independent observation windows; the Federal guide and its indexing experiment remain unchanged.
+
+LAPP day0 is December21,2026, America/Toronto. Observe at28days on January18,2027 (initial cohortDecember21–January17) and90days on March21,2027 (initial cohortDecember21–March20), using settled data and recording freshness. Review indexing/canonical status, relevant queries, impressions/clicks/CTR/position, organic landing/engaged sessions, checklist/walkthrough engagement and platform-qualified store intent. At90days compare settled28day cohorts and landing-page overlap. Suppressed rows are not zero; store clicks are not installs or sales. Keep the disclosed funding-basis/model limitation in interpretation.
+
+Next **research candidates**, not automatically authorized articles: (1) Alberta Public Service Pension Plan (PSPP), clearly distinguished from Ontario PSPP; (2) ATRF's Teachers' and Independent School Teachers' pension audiences, with their plan identities separated. See `alberta-content-opportunities.md` for dated membership evidence and qualifications. Investigate each plan's own legal, retirement, valuation and model-representation provisions; do not copy LAPP's rules or imply compatibility.
+
+Existing Search Console demand informs priorities but is not an absolute prerequisite for entering a new province. Verified audience, differentiated educational value, authoritative sources and an attainable search-intent opportunity may support deliberate geographical expansion. No invented search volumes or fixed publication cadence.
+
 ## SEO Growth Round 1 - Closed
 
 ### Objective
@@ -99,7 +109,7 @@ Success comes from increasing meaningful contributors, not merely publishing add
 
 A new pension-plan guide should begin only when:
 
-- Search Console demonstrates adjacent query demand.
+- Search Console demonstrates adjacent query demand, or documented audience and search-landscape research supports a differentiated geographical expansion.
 - The pension plan has a genuine plan-specific differentiator.
 - Existing pages have had time to stabilize.
 - The article can meet the established editorial QA standard.
